@@ -1,0 +1,78 @@
+# ===========================
+# Hand Gesture Recognition
+# .gitignore
+# ===========================
+
+# ---- Python ----
+__pycache__/
+*.py[cod]
+*$py.class
+*.pyo
+*.pyd
+.Python
+env/
+venv/
+ENV/
+.env
+*.egg
+*.egg-info/
+dist/
+build/
+eggs/
+parts/
+var/
+sdist/
+develop-eggs/
+.installed.cfg
+lib/
+lib64/
+
+# ---- Jupyter Notebooks ----
+.ipynb_checkpoints/
+*/.ipynb_checkpoints/*
+
+# ---- Trained Models (too large for GitHub) ----
+*.h5
+*.keras
+*.pb
+*.tflite
+*.onnx
+model/
+
+# ---- Dataset (upload separately or use Drive) ----
+Dataset/
+data/
+*.jpg
+*.jpeg
+*.png
+*.bmp
+*.gif
+*.mp4
+*.avi
+
+# ---- Google Colab / Drive ----
+drive/
+content/
+
+# ---- OS Files ----
+.DS_Store
+Thumbs.db
+desktop.ini
+*.swp
+*.swo
+
+# ---- IDE ----
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+
+# ---- Logs ----
+*.log
+logs/
+
+# ---- Temporary ----
+tmp/
+temp/
+*.tmp
+photo.jpg
